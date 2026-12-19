@@ -1,0 +1,10 @@
+{
+  "name": "Heritage Total Ag Solutions",
+  "description": "Heritage Total Ag Solutions | St. Augustine & Northeast FL\n4475 U.S. Highway 1 South, Suite 204, St. Augustine, FL 32086 · (904) 495-6368 · Mon–Sun 9:00 AM–5:00 PM\nLand Clearing • Forestry Mulching • Debris Removal • Dirt Work & Site Prep",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
